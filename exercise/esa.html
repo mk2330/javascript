@@ -1,0 +1,28 @@
+<script>
+
+eid=prompt('Enter Employee id.:',)
+eid=parseInt(eid)
+eid=isNaN(eid) ? 0 : eid;
+
+ename=prompt('Enter Employee Name:')
+
+esal=prompt('Enter Employee Salary:')
+esal=parseFloat(esal)
+esal=isNaN(esal) ? 0 : esal;
+
+var hra=esal * 15.0/100;
+var da=esal * 20.0/100;
+var pf=esal* 35.0/100;
+var gp=esal + hra + da;
+var np=gp - pf;
+
+document.write('<br>Enter Employee id.:', eid)
+document.write('<br>Enter Employee Name:', ename)
+document.write('<br>Enter Employee Salary.:', esal)
+document.write('<br>House Rent Allowances:', hra)
+document.write('<br>Dearness Allowance:', da)
+document.write('<br>Provident Fund:', pf)
+document.write('<br>Gross Pay:', gp)
+document.write('<br>Net Pay:', np)
+
+</script>

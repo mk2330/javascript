@@ -1,0 +1,27 @@
+<script>
+rno=prompt('Enter Roll no.:')
+rno=parseInt(rno)
+rno=isNaN(rno) ? 0 : rno;
+
+sname=prompt('Enter Student Name:')
+          
+m1=prompt('Enter Mark-1:')
+m1=parseFloat(m1)
+m1=isNaN(m1) ? 0 : m1;
+
+m2=prompt('Enter Mark-2:')
+m2=parseFloat(m2)
+m2=isNaN(m2) ? 0 : m2;
+
+var total=m1 + m2;
+var avg=total / 2;
+var result=m1 > 34.4 && m2 > 34.4 ? 'Pass' : 'Fail';
+
+document.write('<br>Roll no.: ', rno)
+document.write('<br>Students name: ', sname)
+document.write('<br>Mark-1: ', m1)
+document.write('<br>Mark-2: ', m2)
+document.write('<br>Total: ', total)
+document.write('<br>Average: ', avg)
+document.write('<br>Result: ', result)
+</script>
